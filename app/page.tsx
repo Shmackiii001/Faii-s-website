@@ -90,7 +90,7 @@ export default function Home() {
             </p>
           </div>
           <div className="explore-links">
-            <Link href="/proffession/workissues">
+            <Link scroll={false} href="/proffession/workissues">
               <span className="explore-count">01</span>
               <span>
                 <b>Work & perspective</b>
