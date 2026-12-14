@@ -32,6 +32,15 @@ function Cube() {
       onPointerOut={() => {
         hoverTarget.current = 0;
       }}
+      onPointerDown={() => {
+        hoverTarget.current = 1;
+      }}
+      onPointerUp={() => {
+        hoverTarget.current = 0;
+      }}
+      onPointerCancel={() => {
+        hoverTarget.current = 0;
+      }}
     >
       <planeGeometry args={[10, 10, 64, 64]} />
       <shaderMaterial
