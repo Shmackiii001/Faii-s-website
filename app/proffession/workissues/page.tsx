@@ -80,7 +80,7 @@ export default function WorkIssuesPage() {
         </section>
         <footer className="site-footer">
           <span>© {new Date().getFullYear()} FAITH TEE</span>
-          <Link href="/">Back to introduction ↑</Link>
+          <Link scroll={false} href="/">Back to introduction ↑</Link>
         </footer>
       </main>
     </>

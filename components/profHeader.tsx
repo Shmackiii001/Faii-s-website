@@ -7,10 +7,11 @@ export default function ProfHeader() {
   return (
     <nav className="section-nav" aria-label="Profession pages">
       <span className="section-nav-label">PROFESSION</span>
-      <Link href="/" className={pathname === "/" ? "active" : ""}>
+      <Link scroll={false} href="/" className={pathname === "/" ? "active" : ""}>
         Introduction
       </Link>
       <Link
+        scroll={false}
         href="/proffession/workissues"
         className={pathname === "/proffession/workissues" ? "active" : ""}
       >

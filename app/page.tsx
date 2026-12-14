@@ -98,7 +98,7 @@ export default function Home() {
               </span>
               <span className="explore-arrow">↗</span>
             </Link>
-            <Link href="/lifestyle">
+            <Link scroll={false} href="/lifestyle">
               <span className="explore-count">02</span>
               <span>
                 <b>Life lately</b>
@@ -106,7 +106,7 @@ export default function Home() {
               </span>
               <span className="explore-arrow">↗</span>
             </Link>
-            <Link href="/blog">
+            <Link  scroll={false} href="/blog">
               <span className="explore-count">03</span>
               <span>
                 <b>The journal</b>
