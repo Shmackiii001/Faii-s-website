@@ -16,7 +16,7 @@ export default function Glitch() {
           videoRef.current.play();
         }
       }}
-      className="w-[450px] h-[450px] object-contain"
+      className="w-112.5 h-112.5 object-contain"
     >
       <source src="/videos/glitch.webm" type="video/webm" />
     </video>
