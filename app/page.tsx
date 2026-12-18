@@ -4,6 +4,7 @@ import Header from "@/components/header";
 import ProfHeader from "@/components/profHeader";
 import Sign from "@/components/auth";
 import Slider from "@/components/slider"
+import Toggle from "@/components/ui/toggle"
 const pillars = [
   {
     number: "01",
@@ -24,7 +25,10 @@ const pillars = [
 
 export default function Home() {
   return (
-    <>
+    <div className="relative dark:bg-amber-600">
+    <div className="absolute top-0 right-0 z-20">
+    <Toggle/>
+    </div>
       <Header home />
       <div className="relative z-20">
         <Slider/>
@@ -126,6 +130,6 @@ export default function Home() {
           </span>
         </footer>
       </main>
-    </>
+    </div>
   );
 }

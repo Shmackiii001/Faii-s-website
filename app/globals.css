@@ -67,10 +67,23 @@ a:focus-visible {
 .hero {
   overflow: hidden;
   position: relative;
+}
+.hero-home {
+  /* background-image: url("/veg.jpg");
+ background-size: 100%;
+ background-repeat: "no-repeat"; */
+/* background-color: #bff5e9; */
 
 }
-/* .hero-home {
- 
+/* .backdrop{
+  z-index: 20;
+ background:#00000033;
+ position:absolute;
+ top:0;
+ left:0;
+ width:100%;
+ height:100%;
+
 } */
 .hero-life {
   background: #e1e9d6;

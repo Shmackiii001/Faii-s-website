@@ -53,6 +53,9 @@ export default function Header({ home, lifestyle }: HeaderProps) {
     <header
       className={`hero ${home ? "hero-home" : lifestyle ? "hero-life" : "hero-journal"}`}
     >
+      {home?(<div className="backdrop">
+
+      </div>):""}
       <div className="hero-wrap">
         <div className="hero-wordmark">
           <span className="wordmark-star">✳</span> FK
