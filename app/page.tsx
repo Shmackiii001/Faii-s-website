@@ -5,6 +5,7 @@ import ProfHeader from "@/components/profHeader";
 import Sign from "@/components/auth";
 import Slider from "@/components/slider"
 import Toggle from "@/components/ui/toggle"
+
 const pillars = [
   {
     number: "01",
