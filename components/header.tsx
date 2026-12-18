@@ -1,5 +1,11 @@
-"use client"
-import Shad from "@/components/three"
+"use client";
+import Shad from "@/components/three";
+import { gsap } from "gsap";
+import { useGSAP } from "@gsap/react";
+import { CustomEase } from "gsap/CustomEase";
+import { SplitText } from "gsap/SplitText";
+
+gsap.registerPlugin(useGSAP, SplitText, CustomEase);
 type HeaderProps = { home?: boolean; lifestyle?: boolean; blog?: boolean };
 
 const content = {
@@ -24,6 +30,20 @@ const content = {
 };
 
 export default function Header({ home, lifestyle }: HeaderProps) {
+  useGSAP(() => {
+    let split = SplitText.create(".title", { type: "chars" });
+    gsap.from(split.chars, {
+      ease: CustomEase.create(
+        "custom",
+        "M0,0,C0.126,0.382,0.282,0.674,0.44,0.822,0.632,1.002,0.818,1.001,1,1",
+      ),
+      x: "random(-100, 100)",
+      y: "random(-100, 100)",
+      stagger: 0.1,
+      onComplete: () => split.revert(), // <-- restores original innerHTML
+    });
+  });
+
   const page = home
     ? content.home
     : lifestyle
@@ -40,7 +60,7 @@ export default function Header({ home, lifestyle }: HeaderProps) {
         </div>
         <div className="hero-text">
           <span className="hero-kicker">{page.label}</span>
-          <h1 className="">{page.title}</h1>
+          <h1 className="title">{page.title}</h1>
           <p>{page.subtitle}</p>
         </div>
         {home ? (
@@ -50,7 +70,7 @@ export default function Header({ home, lifestyle }: HeaderProps) {
               role="img"
               aria-label="Portrait of Faith Kepchemboi"
             /> */}
-            <Shad/>
+            <Shad />
             <span className="portrait-label">
               LAW · LIFE · PERSPECTIVE <i>✳</i>
             </span>

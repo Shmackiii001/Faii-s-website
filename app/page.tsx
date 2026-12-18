@@ -3,7 +3,7 @@ import MainNav from "@/components/mainNav";
 import Header from "@/components/header";
 import ProfHeader from "@/components/profHeader";
 import Sign from "@/components/auth";
-
+import Slider from "@/components/slider"
 const pillars = [
   {
     number: "01",
@@ -26,7 +26,10 @@ export default function Home() {
   return (
     <>
       <Header home />
-
+      <div className="relative z-20">
+        <Slider/>
+      </div>
+      
       <MainNav />
       <main className="page-shell">
         <ProfHeader />
